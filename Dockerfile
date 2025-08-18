@@ -17,7 +17,7 @@ WORKDIR /app
 #   && rm -rf /var/lib/apt/lists/*
   
 COPY package*.json .
-RUN npm install --omit=dev && npm run build
+RUN npm install --omit=dev
 # RUN npx playwright install --with-deps
 COPY . .
 EXPOSE 3023
